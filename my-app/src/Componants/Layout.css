@@ -1,0 +1,22 @@
+/* Set entire page to take full height */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Grid container for Layout.jsx */
+.grid-container {
+  display: grid;
+  grid-template-rows: 5% 95%;         /* Navbar 10%, rest 90% */
+  grid-template-columns: 20% 80%;      /* Sidebar 30%, Main 70% */
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Navbar spans both columns at the top */
+.navbar {
+  grid-column: 1 / 3;
+  background-color: rgb(1, 39, 91)
+}
+
